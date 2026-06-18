@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact — TimeTravel Agency</title>
+  <meta name="description" content="Réservez votre voyage temporel ou posez vos questions à nos conseillers. Paris 1889, Crétacé, Florence 1504." />
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- ===== NAV ===== -->
+  <header class="nav">
+    <div class="container nav__inner">
+      <a href="index.html" class="brand" aria-label="TimeTravel Agency — accueil">
+        <svg class="mark" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="18.5" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M11 11 H29 L20 20 Z" fill="currentColor"/><path d="M11 29 H29 L20 20 Z" fill="currentColor"/><circle class="spark" cx="34" cy="7" r="3"/></svg>
+        <span>Time<b>Travel</b></span>
+      </a>
+      <nav class="nav__links" aria-label="Navigation principale">
+        <a href="index.html">Accueil</a>
+        <a href="voyages.html">Nos voyages</a>
+        <a href="concept.html">Notre concept</a>
+        <a href="contact.html" class="active">Contact</a>
+      </nav>
+      <div class="nav__actions">
+        <a href="#" class="nav__lang" aria-label="Changer de langue"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg> FR</a>
+        <a href="#form" class="btn btn--primary">Réserver</a>
+        <button class="nav__toggle" id="menuOpen" aria-label="Ouvrir le menu" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ===== MOBILE MENU ===== -->
+  <div class="mobile-menu" id="mobileMenu">
+    <div class="mobile-menu__top">
+      <span class="brand"><svg class="mark" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="18.5" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M11 11 H29 L20 20 Z" fill="currentColor"/><path d="M11 29 H29 L20 20 Z" fill="currentColor"/><circle class="spark" cx="34" cy="7" r="3"/></svg><span>Time<b>Travel</b></span></span>
+      <button class="mobile-menu__close" id="menuClose" aria-label="Fermer le menu"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+    </div>
+    <nav aria-label="Navigation mobile">
+      <a href="index.html">Accueil</a>
+      <a href="voyages.html">Nos voyages</a>
+      <a href="concept.html">Notre concept</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <div class="mobile-menu__actions">
+      <a href="#" class="btn btn--ghost">FR / EN</a>
+      <a href="#form" class="btn btn--primary btn--lg">Réserver un voyage</a>
+    </div>
+  </div>
+
+  <!-- ===== PAGE HERO ===== -->
+  <section class="pagehero">
+    <div class="container">
+      <div class="breadcrumb"><a href="index.html">Accueil</a> <span>/</span> <span>Contact</span></div>
+      <span class="eyebrow">Contact &amp; réservation</span>
+      <h1>Réservons votre voyage dans le temps</h1>
+      <p>Indiquez-nous l'époque qui vous fait rêver. Un conseiller temporel vous recontacte sous 24&nbsp;heures (de notre présent) pour finaliser votre départ.</p>
+    </div>
+  </section>
+
+  <!-- ===== CONTACT ===== -->
+  <section class="section--tight" id="form">
+    <div class="container">
+      <div class="contact-grid">
+
+        <!-- Info column -->
+        <div class="contact-info reveal">
+          <div class="info-card">
+            <div class="info-card__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M4 4h16v16H4z" opacity="0"/><path d="M22 6 12 13 2 6"/><rect x="2" y="4" width="20" height="16" rx="2"/></svg></div>
+            <div><b>Email</b><p><a href="mailto:bonjour@timetravel.agency">bonjour@timetravel.agency</a></p></div>
+          </div>
+          <div class="info-card">
+            <div class="info-card__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3 19.5 19.5 0 0 1-6-6 19.8 19.8 0 0 1-3-8.7A2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg></div>
+            <div><b>Téléphone</b><p><a href="tel:+33100000000">+33 1 00 00 00 00</a></p></div>
+          </div>
+          <div class="info-card">
+            <div class="info-card__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M21 10c0 6-9 12-9 12s-9-6-9-12a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></div>
+            <div><b>Terminal Temporel</b><p>Quai du Présent, 75007 Paris<br/>Ouvert toutes les époques, 7j/7</p></div>
+          </div>
+          <div class="info-card" style="background:var(--midnight);border-color:var(--midnight)">
+            <div class="info-card__icon" style="background:rgba(255,255,255,.1);color:var(--gold-soft)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div>
+            <div><b style="color:#fff">Conseillers disponibles</b><p style="color:rgba(255,255,255,.7)">Lun – Sam · 9h – 19h (heure du présent)</p></div>
+          </div>
+        </div>
+
+        <!-- Form column -->
+        <form class="form reveal" data-d="1" id="contactForm" novalidate>
+          <div class="form__row">
+            <div class="field">
+              <label for="firstname">Prénom</label>
+              <input type="text" id="firstname" name="firstname" placeholder="Marie" required />
+            </div>
+            <div class="field">
+              <label for="lastname">Nom</label>
+              <input type="text" id="lastname" name="lastname" placeholder="Curie" required />
+            </div>
+          </div>
+          <div class="form__row">
+            <div class="field">
+              <label for="email">Email</label>
+              <input type="email" id="email" name="email" placeholder="marie@exemple.fr" required />
+            </div>
+            <div class="field">
+              <label for="phone">Téléphone</label>
+              <input type="tel" id="phone" name="phone" placeholder="06 00 00 00 00" />
+            </div>
+          </div>
+          <div class="form__row">
+            <div class="field">
+              <label for="destination">Destination temporelle</label>
+              <select id="destination" name="destination" required>
+                <option value="" disabled selected>Choisir une époque…</option>
+                <option value="paris-1889">🗼 Paris 1889 — Belle Époque</option>
+                <option value="cretace">🦕 Crétacé — Dinosaures</option>
+                <option value="florence-1504">🖼️ Florence 1504 — Renaissance</option>
+                <option value="indecis">Je ne sais pas encore</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="travelers">Nombre de voyageurs</label>
+              <select id="travelers" name="travelers">
+                <option value="1">1 voyageur</option>
+                <option value="2" selected>2 voyageurs</option>
+                <option value="3">3 voyageurs</option>
+                <option value="4">4 voyageurs</option>
+                <option value="5+">5 voyageurs ou plus</option>
+              </select>
+            </div>
+          </div>
+          <div class="field">
+            <label for="date">Date de départ souhaitée</label>
+            <input type="date" id="date" name="date" />
+          </div>
+          <div class="field">
+            <label for="message">Votre message</label>
+            <textarea id="message" name="message" placeholder="Parlez-nous de vos envies, vos questions, votre rêve d'époque…"></textarea>
+          </div>
+          <button type="submit" class="btn btn--primary btn--lg" style="width:100%">Envoyer ma demande <span class="arrow">→</span></button>
+          <p class="form__note">En envoyant ce formulaire, vous acceptez d'être recontacté par nos conseillers. Aucune donnée n'est conservée — ceci est une démonstration.</p>
+          <div class="form__success" id="formSuccess" role="status">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="m8 12 3 3 5-6"/></svg>
+            Merci&nbsp;! Votre demande a bien été envoyée. Un conseiller temporel vous répondra très vite.
+          </div>
+        </form>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__top">
+        <div>
+          <span class="brand"><svg class="mark" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="18.5" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M11 11 H29 L20 20 Z" fill="currentColor"/><path d="M11 29 H29 L20 20 Z" fill="currentColor"/><circle class="spark" cx="34" cy="7" r="3"/></svg><span style="color:#fff">Time<b>Travel</b></span></span>
+          <p class="footer__about">La première agence de voyage dans le temps. Trois époques d'exception, une logistique sans faille, des souvenirs éternels.</p>
+          <div class="footer__social">
+            <a href="#" aria-label="Instagram"><svg viewBox="0 0 24 24"><path d="M12 2.2c3.2 0 3.6 0 4.9.1 1.2.1 1.8.3 2.2.4.6.2 1 .5 1.4.9.4.4.7.8.9 1.4.1.4.3 1 .4 2.2.1 1.3.1 1.7.1 4.9s0 3.6-.1 4.9c-.1 1.2-.3 1.8-.4 2.2-.2.6-.5 1-.9 1.4-.4.4-.8.7-1.4.9-.4.1-1 .3-2.2.4-1.3.1-1.7.1-4.9.1s-3.6 0-4.9-.1c-1.2-.1-1.8-.3-2.2-.4a3.7 3.7 0 0 1-1.4-.9 3.7 3.7 0 0 1-.9-1.4c-.1-.4-.3-1-.4-2.2C2.2 15.6 2.2 15.2 2.2 12s0-3.6.1-4.9c.1-1.2.3-1.8.4-2.2.2-.6.5-1 .9-1.4.4-.4.8-.7 1.4-.9.4-.1 1-.3 2.2-.4C8.4 2.2 8.8 2.2 12 2.2zm0 4.9a4.9 4.9 0 1 1 0 9.8 4.9 4.9 0 0 1 0-9.8zm0 8a3.1 3.1 0 1 0 0-6.2 3.1 3.1 0 0 0 0 6.2zm6.3-8.2a1.15 1.15 0 1 1-2.3 0 1.15 1.15 0 0 1 2.3 0z"/></svg></a>
+            <a href="#" aria-label="X"><svg viewBox="0 0 24 24"><path d="M18.9 2H22l-7 8 8.2 12h-6.4l-5-7.3L5.9 22H2.8l7.5-8.6L2.4 2h6.5l4.6 6.7L18.9 2zm-1.1 18h1.7L7.3 3.8H5.5L17.8 20z"/></svg></a>
+            <a href="#" aria-label="Facebook"><svg viewBox="0 0 24 24"><path d="M22 12a10 10 0 1 0-11.6 9.9v-7H7.9V12h2.5V9.8c0-2.5 1.5-3.9 3.8-3.9 1.1 0 2.2.2 2.2.2v2.5h-1.3c-1.2 0-1.6.8-1.6 1.6V12h2.8l-.4 2.9h-2.3v7A10 10 0 0 0 22 12z"/></svg></a>
+          </div>
+        </div>
+        <div class="footer__col"><h4>Voyages</h4><ul><li><a href="voyages.html#paris-1889">Paris 1889</a></li><li><a href="voyages.html#cretace">Crétacé</a></li><li><a href="voyages.html#florence-1504">Florence 1504</a></li><li><a href="voyages.html">Tous les départs</a></li></ul></div>
+        <div class="footer__col"><h4>Agence</h4><ul><li><a href="concept.html">Notre concept</a></li><li><a href="concept.html#securite">Sécurité</a></li><li><a href="concept.html#faq">Questions fréquentes</a></li><li><a href="contact.html">Contact</a></li></ul></div>
+        <div class="footer__col"><h4>Contact</h4><ul><li><a href="mailto:bonjour@timetravel.agency">bonjour@timetravel.agency</a></li><li><a href="tel:+33100000000">+33 1 00 00 00 00</a></li><li><a href="#">Terminal Temporel, Paris</a></li></ul></div>
+      </div>
+      <div class="footer__bottom">
+        <span>© <span id="year">2026</span> TimeTravel Agency. Tous droits réservés.</span>
+        <span class="disclaimer">Agence fictive — projet de démonstration.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

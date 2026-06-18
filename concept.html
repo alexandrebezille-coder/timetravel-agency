@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Notre concept — TimeTravel Agency</title>
+  <meta name="description" content="Comment fonctionne le voyage dans le temps chez TimeTravel Agency : technologie, sécurité, déontologie et questions fréquentes." />
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- ===== NAV ===== -->
+  <header class="nav">
+    <div class="container nav__inner">
+      <a href="index.html" class="brand" aria-label="TimeTravel Agency — accueil">
+        <svg class="mark" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="18.5" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M11 11 H29 L20 20 Z" fill="currentColor"/><path d="M11 29 H29 L20 20 Z" fill="currentColor"/><circle class="spark" cx="34" cy="7" r="3"/></svg>
+        <span>Time<b>Travel</b></span>
+      </a>
+      <nav class="nav__links" aria-label="Navigation principale">
+        <a href="index.html">Accueil</a>
+        <a href="voyages.html">Nos voyages</a>
+        <a href="concept.html" class="active">Notre concept</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <div class="nav__actions">
+        <a href="#" class="nav__lang" aria-label="Changer de langue"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg> FR</a>
+        <a href="contact.html" class="btn btn--primary">Réserver</a>
+        <button class="nav__toggle" id="menuOpen" aria-label="Ouvrir le menu" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ===== MOBILE MENU ===== -->
+  <div class="mobile-menu" id="mobileMenu">
+    <div class="mobile-menu__top">
+      <span class="brand"><svg class="mark" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="18.5" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M11 11 H29 L20 20 Z" fill="currentColor"/><path d="M11 29 H29 L20 20 Z" fill="currentColor"/><circle class="spark" cx="34" cy="7" r="3"/></svg><span>Time<b>Travel</b></span></span>
+      <button class="mobile-menu__close" id="menuClose" aria-label="Fermer le menu"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+    </div>
+    <nav aria-label="Navigation mobile">
+      <a href="index.html">Accueil</a>
+      <a href="voyages.html">Nos voyages</a>
+      <a href="concept.html">Notre concept</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <div class="mobile-menu__actions">
+      <a href="#" class="btn btn--ghost">FR / EN</a>
+      <a href="contact.html" class="btn btn--primary btn--lg">Réserver un voyage</a>
+    </div>
+  </div>
+
+  <!-- ===== PAGE HERO ===== -->
+  <section class="pagehero">
+    <div class="container">
+      <div class="breadcrumb"><a href="index.html">Accueil</a> <span>/</span> <span>Notre concept</span></div>
+      <span class="eyebrow">Notre concept</span>
+      <h1>Le voyage dans le temps, rendu réel &amp; sûr</h1>
+      <p>Derrière chaque départ se cache une décennie de recherche, des protocoles de sécurité inégalés et une obsession : préserver l'Histoire tout en vous la faisant vivre.</p>
+    </div>
+  </section>
+
+  <!-- ===== STORY SPLIT ===== -->
+  <section class="section--tight">
+    <div class="container">
+      <div class="split">
+        <div class="split__media reveal">
+          <img src="images/galaxy.jpg" alt="La Terre vue de l'espace illuminée la nuit" loading="lazy" />
+        </div>
+        <div class="split__body reveal" data-d="1">
+          <span class="eyebrow">Notre histoire</span>
+          <h2>Née d'un rêve, propulsée par la science</h2>
+          <p class="lead">Fondée en 2031 par une équipe de physiciens et d'historiens, TimeTravel Agency a transformé une équation théorique en la plus extraordinaire des agences de voyage.</p>
+          <p style="margin-top:16px">Notre mission est simple : permettre à chacun de témoigner des plus grands moments de l'Histoire — et de la préhistoire — sans jamais en altérer le cours. Nous ne vendons pas des billets. Nous offrons des souvenirs impossibles.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== HOW IT WORKS ===== -->
+  <section class="section" style="background:var(--paper);border-block:1px solid var(--line)">
+    <div class="container">
+      <div class="section-head center reveal">
+        <span class="eyebrow">Le déroulé</span>
+        <h2>Quatre étapes, un saut dans le temps</h2>
+        <p class="lead" style="margin-inline:auto">Un protocole rodé, pensé pour que vous n'ayez qu'à profiter.</p>
+      </div>
+      <div class="steps">
+        <div class="step reveal" data-d="1"><div class="step__num">01</div><h3>Préparation</h3><p>Briefing, examen médical léger et essayage de votre tenue d'époque sur-mesure.</p></div>
+        <div class="step reveal" data-d="2"><div class="step__num">02</div><h3>Calibration</h3><p>La capsule est verrouillée sur vos coordonnées spatio-temporelles, à la seconde près.</p></div>
+        <div class="step reveal" data-d="3"><div class="step__num">03</div><h3>Transit</h3><p>Le saut est instantané pour vous. Vous arrivez dans une zone d'atterrissage sécurisée et discrète.</p></div>
+        <div class="step reveal" data-d="3"><div class="step__num">04</div><h3>Retour</h3><p>Au terme du séjour, le rappel automatique vous ramène à l'instant exact de votre départ.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SAFETY ===== -->
+  <section class="section" id="securite">
+    <div class="container">
+      <div class="split split--rev">
+        <div class="split__media reveal">
+          <img src="images/explorer.jpg" alt="Voyageuse équipée observant un paysage de montagne, carnet à la main" loading="lazy" />
+        </div>
+        <div class="split__body reveal" data-d="1">
+          <span class="eyebrow">Sécurité &amp; déontologie</span>
+          <h2>Aucune place laissée au hasard</h2>
+          <p class="lead">La règle d'or du voyageur temporel : observer sans interférer. Nos dispositifs garantissent votre sécurité et l'intégrité de la trame historique.</p>
+          <ul class="tick-list">
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6 9 17l-5-5"/></svg> Bracelet de rappel d'urgence : un retour immédiat à tout moment</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6 9 17l-5-5"/></svg> Champ d'isolement empêchant toute altération de la chronologie</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6 9 17l-5-5"/></svg> Guides formés aux premiers secours et à la survie de chaque époque</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6 9 17l-5-5"/></svg> Couverture vaccinale et combinaison adaptée à l'environnement visité</li>
+          </ul>
+          <a href="contact.html" class="link-arrow">Poser une question à un conseiller →</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== STATS BAND ===== -->
+  <section class="section--tight">
+    <div class="container">
+      <div class="statband reveal">
+        <div class="stat"><span>2031</span><small>année de fondation</small></div>
+        <div class="stat"><span>47</span><small>experts &amp; historiens</small></div>
+        <div class="stat"><span>1 400<em>+</em></span><small>voyageurs accompagnés</small></div>
+        <div class="stat"><span>100<em>%</em></span><small>retours en sécurité</small></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== VALUES ===== -->
+  <section class="section">
+    <div class="container">
+      <div class="section-head center reveal">
+        <span class="eyebrow">Nos engagements</span>
+        <h2>Ce qui nous guide à chaque départ</h2>
+      </div>
+      <div class="features">
+        <div class="feature reveal" data-d="1">
+          <div class="feature__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></div>
+          <h3>Préserver l'Histoire</h3>
+          <p>Aucune interaction ne doit modifier le passé. L'observation respectueuse est au cœur de notre déontologie.</p>
+        </div>
+        <div class="feature reveal" data-d="2">
+          <div class="feature__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M5 5l2 2M17 17l2 2M19 5l-2 2M7 17l-2 2"/></svg></div>
+          <h3>Émerveiller</h3>
+          <p>Chaque voyage doit provoquer ce frisson rare : être au bon endroit, au plus grand moment.</p>
+        </div>
+        <div class="feature reveal" data-d="3">
+          <div class="feature__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg></div>
+          <h3>Protéger</h3>
+          <p>Votre sécurité prime sur tout. Chaque protocole est conçu pour vous ramener sain et sauf.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FAQ ===== -->
+  <section class="section" id="faq" style="background:var(--paper);border-block:1px solid var(--line)">
+    <div class="container">
+      <div class="section-head center reveal">
+        <span class="eyebrow">Questions fréquentes</span>
+        <h2>Tout ce que vous vous demandez</h2>
+      </div>
+      <div class="faq reveal">
+        <div class="faq__item">
+          <button class="faq__q" aria-expanded="false">Le voyage dans le temps est-il vraiment sans danger&nbsp;? <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12h14"/></svg></button>
+          <div class="faq__a"><p>Absolument. Chaque voyageur porte un bracelet de rappel d'urgence et évolue dans une zone sécurisée encadrée par nos guides. À ce jour, 100&nbsp;% de nos voyageurs sont revenus en parfaite santé, à la seconde exacte de leur départ.</p></div>
+        </div>
+        <div class="faq__item">
+          <button class="faq__q" aria-expanded="false">Puis-je modifier le passé&nbsp;? <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12h14"/></svg></button>
+          <div class="faq__a"><p>Non, et c'est volontaire. Un champ d'isolement chrono-stable vous empêche d'altérer la trame historique. Vous êtes un observateur privilégié&nbsp;: vous voyez tout, mais l'Histoire suit son cours.</p></div>
+        </div>
+        <div class="faq__item">
+          <button class="faq__q" aria-expanded="false">Faut-il une préparation physique particulière&nbsp;? <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12h14"/></svg></button>
+          <div class="faq__a"><p>Les voyages à Paris 1889 et Florence 1504 sont accessibles à tous. L'expédition au Crétacé demande une condition physique correcte&nbsp;; un examen médical léger est réalisé lors du briefing.</p></div>
+        </div>
+        <div class="faq__item">
+          <button class="faq__q" aria-expanded="false">Que dois-je emporter&nbsp;? <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12h14"/></svg></button>
+          <div class="faq__a"><p>Rien&nbsp;! Tenues d'époque, monnaie locale, équipement de sécurité et combinaison adaptée sont entièrement fournis. Les objets contemporains restent au terminal de départ.</p></div>
+        </div>
+        <div class="faq__item">
+          <button class="faq__q" aria-expanded="false">Combien de temps dure réellement un voyage&nbsp;? <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12h14"/></svg></button>
+          <div class="faq__a"><p>Vous vivez l'intégralité du séjour (3 à 5 jours selon la destination), mais vous revenez à l'instant exact de votre départ. Pour vos proches restés au présent, vous ne vous êtes absenté qu'une poignée de secondes.</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CTA ===== -->
+  <section class="section--tight">
+    <div class="container">
+      <div class="cta reveal">
+        <img src="images/paris-eiffel.jpg" alt="La tour Eiffel au crépuscule" />
+        <h2>Prêt à écrire un souvenir hors du temps&nbsp;?</h2>
+        <p>Réservez votre départ ou échangez avec l'un de nos conseillers temporels.</p>
+        <div class="btn-row">
+          <a href="contact.html" class="btn btn--primary btn--lg">Réserver mon voyage <span class="arrow">→</span></a>
+          <a href="voyages.html" class="btn btn--light btn--lg">Voir les destinations</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__top">
+        <div>
+          <span class="brand"><svg class="mark" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="18.5" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M11 11 H29 L20 20 Z" fill="currentColor"/><path d="M11 29 H29 L20 20 Z" fill="currentColor"/><circle class="spark" cx="34" cy="7" r="3"/></svg><span style="color:#fff">Time<b>Travel</b></span></span>
+          <p class="footer__about">La première agence de voyage dans le temps. Trois époques d'exception, une logistique sans faille, des souvenirs éternels.</p>
+          <div class="footer__social">
+            <a href="#" aria-label="Instagram"><svg viewBox="0 0 24 24"><path d="M12 2.2c3.2 0 3.6 0 4.9.1 1.2.1 1.8.3 2.2.4.6.2 1 .5 1.4.9.4.4.7.8.9 1.4.1.4.3 1 .4 2.2.1 1.3.1 1.7.1 4.9s0 3.6-.1 4.9c-.1 1.2-.3 1.8-.4 2.2-.2.6-.5 1-.9 1.4-.4.4-.8.7-1.4.9-.4.1-1 .3-2.2.4-1.3.1-1.7.1-4.9.1s-3.6 0-4.9-.1c-1.2-.1-1.8-.3-2.2-.4a3.7 3.7 0 0 1-1.4-.9 3.7 3.7 0 0 1-.9-1.4c-.1-.4-.3-1-.4-2.2C2.2 15.6 2.2 15.2 2.2 12s0-3.6.1-4.9c.1-1.2.3-1.8.4-2.2.2-.6.5-1 .9-1.4.4-.4.8-.7 1.4-.9.4-.1 1-.3 2.2-.4C8.4 2.2 8.8 2.2 12 2.2zm0 4.9a4.9 4.9 0 1 1 0 9.8 4.9 4.9 0 0 1 0-9.8zm0 8a3.1 3.1 0 1 0 0-6.2 3.1 3.1 0 0 0 0 6.2zm6.3-8.2a1.15 1.15 0 1 1-2.3 0 1.15 1.15 0 0 1 2.3 0z"/></svg></a>
+            <a href="#" aria-label="X"><svg viewBox="0 0 24 24"><path d="M18.9 2H22l-7 8 8.2 12h-6.4l-5-7.3L5.9 22H2.8l7.5-8.6L2.4 2h6.5l4.6 6.7L18.9 2zm-1.1 18h1.7L7.3 3.8H5.5L17.8 20z"/></svg></a>
+            <a href="#" aria-label="Facebook"><svg viewBox="0 0 24 24"><path d="M22 12a10 10 0 1 0-11.6 9.9v-7H7.9V12h2.5V9.8c0-2.5 1.5-3.9 3.8-3.9 1.1 0 2.2.2 2.2.2v2.5h-1.3c-1.2 0-1.6.8-1.6 1.6V12h2.8l-.4 2.9h-2.3v7A10 10 0 0 0 22 12z"/></svg></a>
+          </div>
+        </div>
+        <div class="footer__col"><h4>Voyages</h4><ul><li><a href="voyages.html#paris-1889">Paris 1889</a></li><li><a href="voyages.html#cretace">Crétacé</a></li><li><a href="voyages.html#florence-1504">Florence 1504</a></li><li><a href="voyages.html">Tous les départs</a></li></ul></div>
+        <div class="footer__col"><h4>Agence</h4><ul><li><a href="concept.html">Notre concept</a></li><li><a href="concept.html#securite">Sécurité</a></li><li><a href="concept.html#faq">Questions fréquentes</a></li><li><a href="contact.html">Contact</a></li></ul></div>
+        <div class="footer__col"><h4>Contact</h4><ul><li><a href="mailto:bonjour@timetravel.agency">bonjour@timetravel.agency</a></li><li><a href="tel:+33100000000">+33 1 00 00 00 00</a></li><li><a href="#">Terminal Temporel, Paris</a></li></ul></div>
+      </div>
+      <div class="footer__bottom">
+        <span>© <span id="year">2026</span> TimeTravel Agency. Tous droits réservés.</span>
+        <span class="disclaimer">Agence fictive — projet de démonstration.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

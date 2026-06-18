@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TimeTravel Agency — Voyagez à travers le temps</title>
+  <meta name="description" content="L'unique agence de voyage temporel. Trois destinations exclusives : Paris 1889, le Crétacé et la Florence de la Renaissance. Une expérience d'un autre temps." />
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- ===== NAV ===== -->
+  <header class="nav">
+    <div class="container nav__inner">
+      <a href="index.html" class="brand" aria-label="TimeTravel Agency — accueil">
+        <svg class="mark" viewBox="0 0 40 40" aria-hidden="true">
+          <circle cx="20" cy="20" r="18.5" fill="none" stroke="currentColor" stroke-width="1.6"/>
+          <path d="M11 11 H29 L20 20 Z" fill="currentColor"/>
+          <path d="M11 29 H29 L20 20 Z" fill="currentColor"/>
+          <circle class="spark" cx="34" cy="7" r="3"/>
+        </svg>
+        <span>Time<b>Travel</b></span>
+      </a>
+      <nav class="nav__links" aria-label="Navigation principale">
+        <a href="index.html" class="active">Accueil</a>
+        <a href="voyages.html">Nos voyages</a>
+        <a href="concept.html">Notre concept</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <div class="nav__actions">
+        <a href="#" class="nav__lang" aria-label="Changer de langue">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg>
+          FR
+        </a>
+        <a href="contact.html" class="btn btn--primary">Réserver</a>
+        <button class="nav__toggle" id="menuOpen" aria-label="Ouvrir le menu" aria-expanded="false">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ===== MOBILE MENU ===== -->
+  <div class="mobile-menu" id="mobileMenu">
+    <div class="mobile-menu__top">
+      <span class="brand">
+        <svg class="mark" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="18.5" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M11 11 H29 L20 20 Z" fill="currentColor"/><path d="M11 29 H29 L20 20 Z" fill="currentColor"/><circle class="spark" cx="34" cy="7" r="3"/></svg>
+        <span>Time<b>Travel</b></span>
+      </span>
+      <button class="mobile-menu__close" id="menuClose" aria-label="Fermer le menu">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M6 6l12 12M18 6L6 18"/></svg>
+      </button>
+    </div>
+    <nav aria-label="Navigation mobile">
+      <a href="index.html">Accueil</a>
+      <a href="voyages.html">Nos voyages</a>
+      <a href="concept.html">Notre concept</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <div class="mobile-menu__actions">
+      <a href="#" class="btn btn--ghost">FR / EN</a>
+      <a href="contact.html" class="btn btn--primary btn--lg">Réserver un voyage</a>
+    </div>
+  </div>
+
+  <!-- ===== HERO ===== -->
+  <section class="hero">
+    <div class="hero__media">
+      <img src="images/stars.jpg" alt="Ciel étoilé et voie lactée au-dessus de montagnes au crépuscule" />
+    </div>
+    <div class="container hero__inner">
+      <span class="hero__tag"><span class="dot"></span> Départs garantis · 3 époques exclusives</span>
+      <h1>Et si vos vacances <em>changeaient</em> d'époque&nbsp;?</h1>
+      <p class="hero__sub">TimeTravel Agency est la première agence de voyage dans le temps. Réservez un séjour authentique en 1889, au Crétacé ou dans la Florence de la Renaissance — encadré, sécurisé, inoubliable.</p>
+
+      <!-- Search / booking bar -->
+      <div class="searchbar" role="search">
+        <div class="searchbar__field">
+          <label for="searchDest">Destination temporelle</label>
+          <select id="searchDest" aria-label="Choisir une destination">
+            <option value="paris-1889">Paris · 1889</option>
+            <option value="cretace">Crétacé · -65 M d'années</option>
+            <option value="florence-1504">Florence · 1504</option>
+          </select>
+        </div>
+        <div class="searchbar__field">
+          <label for="searchDate">Date de départ</label>
+          <input type="text" id="searchDate" placeholder="Ajouter des dates" />
+        </div>
+        <div class="searchbar__field">
+          <label for="searchPax">Voyageurs</label>
+          <input type="text" id="searchPax" placeholder="2 voyageurs" />
+        </div>
+        <div class="searchbar__go">
+          <button class="btn btn--primary" id="searchGo" aria-label="Rechercher un voyage">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+          </button>
+        </div>
+      </div>
+
+      <div class="hero__stats">
+        <div><span>3</span><small>époques exclusives</small></div>
+        <div><span>1 400+</span><small>voyageurs revenus ravis</small></div>
+        <div><span>100%</span><small>retours sans paradoxe</small></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== DESTINATIONS ===== -->
+  <section class="section" id="destinations">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">Nos destinations</span>
+        <h2>Trois époques, trois aventures hors du temps</h2>
+        <p class="lead">Chaque séjour est conçu comme un voyage Airbnb… mais à des siècles, voire des millions d'années d'ici. Hébergement d'époque, guides historiens et combinaison temporelle fournie.</p>
+      </div>
+
+      <div class="cards-grid">
+        <!-- Paris -->
+        <a href="voyages.html#paris-1889" class="dcard reveal" data-d="1">
+          <div class="dcard__media">
+            <img src="images/paris-belle-epoque.jpg" alt="La tour Eiffel vue depuis une rue pavée parisienne au coucher du soleil" loading="lazy" />
+            <span class="dcard__badge">Coup de cœur</span>
+            <button class="dcard__fav" aria-label="Ajouter aux favoris" aria-pressed="false"><svg viewBox="0 0 24 24"><path d="M12 21s-8-5.3-8-10.8A4.2 4.2 0 0 1 12 6a4.2 4.2 0 0 1 8 4.2C20 15.7 12 21 12 21z"/></svg></button>
+          </div>
+          <div class="dcard__body">
+            <div class="dcard__row">
+              <span class="dcard__title">Paris 1889</span>
+              <span class="dcard__rate"><svg viewBox="0 0 24 24"><path d="M12 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 18l-6 3.4 1.4-6.8L2.3 9.1l6.9-.8z"/></svg>4,97</span>
+            </div>
+            <p class="dcard__era">Exposition Universelle &amp; Belle Époque</p>
+            <p class="dcard__desc">Assistez à l'inauguration de la tour Eiffel parmi la foule en chapeaux haut-de-forme.</p>
+            <p class="dcard__price"><b>12 900 €</b> <span>/ 3 jours · tout compris</span></p>
+          </div>
+        </a>
+
+        <!-- Crétacé -->
+        <a href="voyages.html#cretace" class="dcard reveal" data-d="2">
+          <div class="dcard__media">
+            <img src="images/dino-trex.jpg" alt="Dinosaure dans une jungle préhistorique dense et verdoyante" loading="lazy" />
+            <span class="dcard__badge">Expédition extrême</span>
+            <button class="dcard__fav" aria-label="Ajouter aux favoris" aria-pressed="false"><svg viewBox="0 0 24 24"><path d="M12 21s-8-5.3-8-10.8A4.2 4.2 0 0 1 12 6a4.2 4.2 0 0 1 8 4.2C20 15.7 12 21 12 21z"/></svg></button>
+          </div>
+          <div class="dcard__body">
+            <div class="dcard__row">
+              <span class="dcard__title">Crétacé</span>
+              <span class="dcard__rate"><svg viewBox="0 0 24 24"><path d="M12 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 18l-6 3.4 1.4-6.8L2.3 9.1l6.9-.8z"/></svg>4,89</span>
+            </div>
+            <p class="dcard__era">-65 millions d'années · Derniers jours des dinosaures</p>
+            <p class="dcard__desc">Observez les dinosaures dans leur habitat depuis un abri d'observation blindé.</p>
+            <p class="dcard__price"><b>24 500 €</b> <span>/ 5 jours · expédition guidée</span></p>
+          </div>
+        </a>
+
+        <!-- Florence -->
+        <a href="voyages.html#florence-1504" class="dcard reveal" data-d="3">
+          <div class="dcard__media">
+            <img src="images/florence-duomo.jpg" alt="La cathédrale et le Duomo de Florence dominant les toits de la ville" loading="lazy" />
+            <span class="dcard__badge">Best-seller</span>
+            <button class="dcard__fav" aria-label="Ajouter aux favoris" aria-pressed="false"><svg viewBox="0 0 24 24"><path d="M12 21s-8-5.3-8-10.8A4.2 4.2 0 0 1 12 6a4.2 4.2 0 0 1 8 4.2C20 15.7 12 21 12 21z"/></svg></button>
+          </div>
+          <div class="dcard__body">
+            <div class="dcard__row">
+              <span class="dcard__title">Florence 1504</span>
+              <span class="dcard__rate"><svg viewBox="0 0 24 24"><path d="M12 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 18l-6 3.4 1.4-6.8L2.3 9.1l6.9-.8z"/></svg>4,95</span>
+            </div>
+            <p class="dcard__era">Renaissance · Âge d'or artistique</p>
+            <p class="dcard__desc">Croisez Léonard de Vinci et admirez le David fraîchement dévoilé de Michel-Ange.</p>
+            <p class="dcard__price"><b>15 800 €</b> <span>/ 4 jours · atelier privé</span></p>
+          </div>
+        </a>
+      </div>
+
+      <div class="center" style="margin-top:48px">
+        <a href="voyages.html" class="btn btn--dark btn--lg">Voir tous les voyages <span class="arrow">→</span></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== WHY US ===== -->
+  <section class="section" style="background:var(--paper);border-block:1px solid var(--line)">
+    <div class="container">
+      <div class="section-head center reveal">
+        <span class="eyebrow">Pourquoi nous</span>
+        <h2>Le voyage d'une vie, en toute sérénité</h2>
+        <p class="lead" style="margin-inline:auto">Nous combinons l'émerveillement de l'Histoire avec une logistique d'exception et une sécurité absolue.</p>
+      </div>
+      <div class="features">
+        <div class="feature reveal" data-d="1">
+          <div class="feature__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg></div>
+          <h3>Sécurité temporelle</h3>
+          <p>Combinaison de protection fournie, retour automatique programmé et zéro interaction risquée avec la trame historique.</p>
+        </div>
+        <div class="feature reveal" data-d="2">
+          <div class="feature__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M20 7h-7l-2-2H4a2 2 0 0 0-2 2v10a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2z"/></svg></div>
+          <h3>Guides historiens</h3>
+          <p>Des experts diplômés vous accompagnent, parlent la langue de l'époque et connaissent chaque détail du contexte.</p>
+        </div>
+        <div class="feature reveal" data-d="3">
+          <div class="feature__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div>
+          <h3>Immersion totale</h3>
+          <p>Tenues d'époque, monnaie locale, hébergement authentique : vous ne visitez pas l'Histoire, vous la vivez.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== HOW IT WORKS ===== -->
+  <section class="section">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">Comment ça marche</span>
+        <h2>Du salon de départ à votre époque</h2>
+      </div>
+      <div class="steps">
+        <div class="step reveal" data-d="1"><div class="step__num">01</div><h3>Choisissez l'époque</h3><p>Sélectionnez votre destination temporelle et vos dates parmi nos trois itinéraires exclusifs.</p></div>
+        <div class="step reveal" data-d="2"><div class="step__num">02</div><h3>Briefing &amp; préparation</h3><p>Formation d'une demi-journée, essayage des tenues et règles d'or du voyageur temporel.</p></div>
+        <div class="step reveal" data-d="3"><div class="step__num">03</div><h3>Transit temporel</h3><p>Embarquez dans la capsule depuis notre terminal. Le saut dure à peine quelques secondes.</p></div>
+        <div class="step reveal" data-d="3"><div class="step__num">04</div><h3>Vivez l'Histoire</h3><p>Profitez, observez, émerveillez-vous — puis revenez à l'instant exact de votre départ.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SPLIT SHOWCASE ===== -->
+  <section class="section" style="background:var(--paper);border-block:1px solid var(--line)">
+    <div class="container">
+      <div class="split">
+        <div class="split__body reveal">
+          <span class="eyebrow">L'expérience signature</span>
+          <h2>Une nuit à la Belle Époque</h2>
+          <p class="lead">Dînez sous les lumières naissantes de l'électricité, valsez au son d'un orchestre de 1889 et logez dans un appartement haussmannien réservé rien que pour vous.</p>
+          <ul class="tick-list">
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6 9 17l-5-5"/></svg> Accès privilégié au sommet de la tour Eiffel le soir de l'inauguration</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6 9 17l-5-5"/></svg> Garde-robe d'époque sur-mesure incluse</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6 9 17l-5-5"/></svg> Concierge historien disponible 24h/24</li>
+          </ul>
+          <a href="voyages.html#paris-1889" class="link-arrow">Découvrir Paris 1889 →</a>
+        </div>
+        <div class="split__media reveal" data-d="1">
+          <img src="images/paris-eiffel.jpg" alt="La tour Eiffel illuminée au crépuscule au-dessus de la Seine" loading="lazy" />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== STATS BAND ===== -->
+  <section class="section--tight">
+    <div class="container">
+      <div class="statband reveal">
+        <div class="stat"><span>3</span><small>destinations temporelles</small></div>
+        <div class="stat"><span>1 400<em>+</em></span><small>voyageurs depuis l'ouverture</small></div>
+        <div class="stat"><span>4,9<em>/5</em></span><small>note moyenne</small></div>
+        <div class="stat"><span>0</span><small>paradoxe à ce jour</small></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== TESTIMONIALS ===== -->
+  <section class="section">
+    <div class="container">
+      <div class="section-head center reveal">
+        <span class="eyebrow">Ils en sont revenus</span>
+        <h2>Des souvenirs vieux de plusieurs siècles</h2>
+      </div>
+      <div class="quotes">
+        <figure class="quote reveal" data-d="1">
+          <div class="quote__stars"><svg viewBox="0 0 24 24"><path d="M12 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 18l-6 3.4 1.4-6.8L2.3 9.1l6.9-.8z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 18l-6 3.4 1.4-6.8L2.3 9.1l6.9-.8z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 18l-6 3.4 1.4-6.8L2.3 9.1l6.9-.8z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 18l-6 3.4 1.4-6.8L2.3 9.1l6.9-.8z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 18l-6 3.4 1.4-6.8L2.3 9.1l6.9-.8z"/></svg></div>
+          <p>« J'ai serré la main d'un peintre en 1504. Aucune autre agence ne pourra jamais rivaliser. »</p>
+          <figcaption class="quote__author"><span class="avatar">CL</span><span><b>Camille L.</b><small>Florence 1504</small></span></figcaption>
+        </figure>
+        <figure class="quote reveal" data-d="2">
+          <div class="quote__stars"><svg viewBox="0 0 24 24"><path d="M12 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 18l-6 3.4 1.4-6.8L2.3 9.1l6.9-.8z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 18l-6 3.4 1.4-6.8L2.3 9.1l6.9-.8z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 18l-6 3.4 1.4-6.8L2.3 9.1l6.9-.8z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 18l-6 3.4 1.4-6.8L2.3 9.1l6.9-.8z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 18l-6 3.4 1.4-6.8L2.3 9.1l6.9-.8z"/></svg></div>
+          <p>« Voir un tricératops à vingt mètres, protégé mais bien réel. Frissons garantis, sécurité parfaite. »</p>
+          <figcaption class="quote__author"><span class="avatar">RD</span><span><b>Raphaël D.</b><small>Crétacé</small></span></figcaption>
+        </figure>
+        <figure class="quote reveal" data-d="3">
+          <div class="quote__stars"><svg viewBox="0 0 24 24"><path d="M12 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 18l-6 3.4 1.4-6.8L2.3 9.1l6.9-.8z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 18l-6 3.4 1.4-6.8L2.3 9.1l6.9-.8z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 18l-6 3.4 1.4-6.8L2.3 9.1l6.9-.8z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 18l-6 3.4 1.4-6.8L2.3 9.1l6.9-.8z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 18l-6 3.4 1.4-6.8L2.3 9.1l6.9-.8z"/></svg></div>
+          <p>« L'inauguration de la tour Eiffel, en chair et en os. Mon mari a pleuré. Moi aussi. »</p>
+          <figcaption class="quote__author"><span class="avatar">SM</span><span><b>Sophie M.</b><small>Paris 1889</small></span></figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CTA ===== -->
+  <section class="section--tight">
+    <div class="container">
+      <div class="cta reveal">
+        <img src="images/galaxy.jpg" alt="La Terre vue de l'espace, illuminée par les lumières des villes la nuit" />
+        <h2>Votre prochaine destination est une époque</h2>
+        <p>Les places sont strictement limitées à chaque départ. Réservez votre saut dans le temps dès aujourd'hui.</p>
+        <div class="btn-row">
+          <a href="contact.html" class="btn btn--primary btn--lg">Réserver mon voyage <span class="arrow">→</span></a>
+          <a href="concept.html" class="btn btn--light btn--lg">Comprendre le concept</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__top">
+        <div>
+          <span class="brand">
+            <svg class="mark" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="18.5" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M11 11 H29 L20 20 Z" fill="currentColor"/><path d="M11 29 H29 L20 20 Z" fill="currentColor"/><circle class="spark" cx="34" cy="7" r="3"/></svg>
+            <span style="color:#fff">Time<b>Travel</b></span>
+          </span>
+          <p class="footer__about">La première agence de voyage dans le temps. Trois époques d'exception, une logistique sans faille, des souvenirs éternels.</p>
+          <div class="footer__social">
+            <a href="#" aria-label="Instagram"><svg viewBox="0 0 24 24"><path d="M12 2.2c3.2 0 3.6 0 4.9.1 1.2.1 1.8.3 2.2.4.6.2 1 .5 1.4.9.4.4.7.8.9 1.4.1.4.3 1 .4 2.2.1 1.3.1 1.7.1 4.9s0 3.6-.1 4.9c-.1 1.2-.3 1.8-.4 2.2-.2.6-.5 1-.9 1.4-.4.4-.8.7-1.4.9-.4.1-1 .3-2.2.4-1.3.1-1.7.1-4.9.1s-3.6 0-4.9-.1c-1.2-.1-1.8-.3-2.2-.4a3.7 3.7 0 0 1-1.4-.9 3.7 3.7 0 0 1-.9-1.4c-.1-.4-.3-1-.4-2.2C2.2 15.6 2.2 15.2 2.2 12s0-3.6.1-4.9c.1-1.2.3-1.8.4-2.2.2-.6.5-1 .9-1.4.4-.4.8-.7 1.4-.9.4-.1 1-.3 2.2-.4C8.4 2.2 8.8 2.2 12 2.2zm0 1.8c-3.1 0-3.5 0-4.7.1-1.1 0-1.7.2-2.1.4-.5.2-.9.4-1.3.8-.4.4-.6.8-.8 1.3-.2.4-.3 1-.4 2.1C2.6 9.5 2.6 9.9 2.6 13s0 3.5.1 4.7c0 1.1.2 1.7.4 2.1.2.5.4.9.8 1.3.4.4.8.6 1.3.8.4.2 1 .3 2.1.4 1.2.1 1.6.1 4.7.1s3.5 0 4.7-.1c1.1 0 1.7-.2 2.1-.4.5-.2.9-.4 1.3-.8.4-.4.6-.8.8-1.3.2-.4.3-1 .4-2.1.1-1.2.1-1.6.1-4.7s0-3.5-.1-4.7c0-1.1-.2-1.7-.4-2.1a3.5 3.5 0 0 0-.8-1.3 3.5 3.5 0 0 0-1.3-.8c-.4-.2-1-.3-2.1-.4-1.2-.1-1.6-.1-4.7-.1zm0 3.1a4.9 4.9 0 1 1 0 9.8 4.9 4.9 0 0 1 0-9.8zm0 8a3.1 3.1 0 1 0 0-6.2 3.1 3.1 0 0 0 0 6.2zm6.3-8.2a1.15 1.15 0 1 1-2.3 0 1.15 1.15 0 0 1 2.3 0z"/></svg></a>
+            <a href="#" aria-label="X"><svg viewBox="0 0 24 24"><path d="M18.9 2H22l-7 8 8.2 12h-6.4l-5-7.3L5.9 22H2.8l7.5-8.6L2.4 2h6.5l4.6 6.7L18.9 2zm-1.1 18h1.7L7.3 3.8H5.5L17.8 20z"/></svg></a>
+            <a href="#" aria-label="Facebook"><svg viewBox="0 0 24 24"><path d="M22 12a10 10 0 1 0-11.6 9.9v-7H7.9V12h2.5V9.8c0-2.5 1.5-3.9 3.8-3.9 1.1 0 2.2.2 2.2.2v2.5h-1.3c-1.2 0-1.6.8-1.6 1.6V12h2.8l-.4 2.9h-2.3v7A10 10 0 0 0 22 12z"/></svg></a>
+          </div>
+        </div>
+        <div class="footer__col">
+          <h4>Voyages</h4>
+          <ul>
+            <li><a href="voyages.html#paris-1889">Paris 1889</a></li>
+            <li><a href="voyages.html#cretace">Crétacé</a></li>
+            <li><a href="voyages.html#florence-1504">Florence 1504</a></li>
+            <li><a href="voyages.html">Tous les départs</a></li>
+          </ul>
+        </div>
+        <div class="footer__col">
+          <h4>Agence</h4>
+          <ul>
+            <li><a href="concept.html">Notre concept</a></li>
+            <li><a href="concept.html#securite">Sécurité</a></li>
+            <li><a href="concept.html#faq">Questions fréquentes</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer__col">
+          <h4>Contact</h4>
+          <ul>
+            <li><a href="mailto:bonjour@timetravel.agency">bonjour@timetravel.agency</a></li>
+            <li><a href="tel:+33100000000">+33 1 00 00 00 00</a></li>
+            <li><a href="#">Terminal Temporel, Paris</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <span>© <span id="year">2026</span> TimeTravel Agency. Tous droits réservés.</span>
+        <span class="disclaimer">Agence fictive — projet de démonstration.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
